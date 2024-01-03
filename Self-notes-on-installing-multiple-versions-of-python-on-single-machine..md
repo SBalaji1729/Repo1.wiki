@@ -5,7 +5,7 @@ For example I wanted to install python 2.7 and python 3.12 on same laptop.
 
 _Note_ : Python 2.7 reached the end of its life on January 1st, 2020. But I still wanted to play with Python 2.7 hence wanted both python 2 and 3.
 
-**Windows and MacOS Steps are given below : **
+**Windows and MacOS Steps are given below**
 
 # Windows 
 
