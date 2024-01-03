@@ -25,12 +25,9 @@ Start -> Settings -> Apps -> Advanced App Settings -> App Execution Aliases -> C
 Now you can use both python 2 and 3. Use the launcher py to do this. 
 
 **C> py -2**
-
-`Python 2.7.18 (v2.7.18:8d21aa21f2, Apr 20 2020, 13:25:05) [MSC v.1500 64 bit (AMD64)] on win32`
-
-`Type "help", "copyright", "credits" or "license" for more information.`
-
-`>>> quit()`
+> Python 2.7.18 (v2.7.18:8d21aa21f2, Apr 20 2020, 13:25:05) [MSC v.1500 64 bit (AMD64)] on win32`
+> Type "help", "copyright", "credits" or "license" for more information.`
+> >>> quit()
 
 **C> py -3**
 `Python 3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)] on win32`
