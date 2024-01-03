@@ -16,11 +16,11 @@ Start -> Settings -> Apps -> Advanced App Settings -> App Execution Aliases -> C
 
 * Add the following paths to Windows path : (System Environment variables, PATH) 
 
-C:\Python27  - this is where python 2 executable is located 
-C:\Python27\Scripts - required so you can use pip2 (which is pip installer for python 2) 
-C:\Python312  - this is where python 3 executable is located 
-C:\Python312\Scripts - required so you can use pip3 (which is pip installer for python 3) 
-C:\Users\<username>\AppData\Local\Programs\Python\Launcher : This is where python launcher py.exe is located 
+* C:\Python27  - this is where python 2 executable is located 
+* C:\Python27\Scripts - required so you can use pip2 (which is pip installer for python 2) 
+* C:\Python312  - this is where python 3 executable is located 
+* C:\Python312\Scripts - required so you can use pip3 (which is pip installer for python 3) 
+* C:\Users\<username>\AppData\Local\Programs\Python\Launcher : This is where python launcher py.exe is located 
 
 Now you can use both python 2 and 3. Use the launcher py to do this. 
 
