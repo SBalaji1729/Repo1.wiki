@@ -5,8 +5,8 @@ For example I wanted to install python 2.7 and python 3.12 on same laptop.
 
 _Note_ : Python 2.7 reached the end of its life on January 1st, 2020. But I still wanted to play with Python 2.7 hence wanted both python 2 and 3 on my laptops. 
 
-Windows and MacOS Steps for installing multiple versions of python are given below
 
+****Test line 
 # Windows 
 
 * Typing python on windows takes you to Microsoft store. Disable this as follows : 
@@ -23,7 +23,7 @@ Start -> Settings -> Apps -> Advanced App Settings -> App Execution Aliases -> C
   * C:\Users\<username>\AppData\Local\Programs\Python\Launcher : This is where python launcher py.exe is located **
 
 Now you can use both python 2 and 3. Use the launcher py to do this. 
-
+****test line 
 **C> py -2**
 > Python 2.7.18 (v2.7.18:8d21aa21f2, Apr 20 2020, 13:25:05) [MSC v.1500 64 bit (AMD64)] on win32`
 > Type "help", "copyright", "credits" or "license" for more information.`
