@@ -21,7 +21,7 @@ Start -> Settings -> Apps -> Advanced App Settings -> App Execution Aliases -> C
   * C:\Python312\Scripts - required so you can use pip3 (pip : python package manager for python 3) 
   * C:\Users\<username>\AppData\Local\Programs\Python\Launcher : This is where python launcher py.exe is located 
 
-Now you can use both python 2 and 3. Use the "py" launcher to do this. 
+Now you can use both python 2 and 3. Use the "py" launcher to do this. Start a new command prompt or windows powershell so that the PATH change above takes effect.
 <pre>
 C:\> py -2
 Python 2.7.18 (v2.7.18:8d21aa21f2, Apr 20 2020, 13:25:05) [MSC v.1500 64 bit (AMD64)] on win32
@@ -123,7 +123,7 @@ $ bash homebrew_installer.sh
 
 You will be asked for sudo access. Complete homebrew installation by accepting the defaults.
 
-**List packages that can be downloaded and installed : shows a count of 6900 or so ...**
+**List packages that can be downloaded and installed : shows a count of almost 7000 or so ...**
 <pre>
 $ brew formulae  | wc -l
 6986 
