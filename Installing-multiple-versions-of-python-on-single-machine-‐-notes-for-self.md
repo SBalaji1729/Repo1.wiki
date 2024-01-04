@@ -1,7 +1,5 @@
 
-# Installing multiple versions of python on same machine - Notes for self
-
-For example I wanted to install python 2.7 and python 3.12 on same laptop.
+Can we install multiple versions of python on the same machine ? For example I wanted to install python 2.7 and python 3.12 on same laptop. Wanted to document my steps here as I embarked on this journey on Windows 11 and MacOS 13 (Ventura) <BR>
 
 _Note_ : Python 2.7 reached the end of its life on January 1st, 2020. But I still wanted to play with Python 2.7 hence wanted both python 2 and 3 on my laptops. 
 
